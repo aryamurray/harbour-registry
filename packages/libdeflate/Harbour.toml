@@ -17,7 +17,7 @@
 # binutils far older than itself and is not reproduced.)
 [package]
 name = "libdeflate"
-version = "1.26.0"
+version = "1.27.0"
 description = "Fast whole-buffer DEFLATE, zlib and gzip compression and decompression"
 license = "MIT"
 homepage = "https://github.com/ebiggers/libdeflate"

@@ -1,0 +1,15 @@
+[package]
+name = "libdeflate"
+version = "1.27.0"
+
+[source.tarball]
+url = "https://github.com/ebiggers/libdeflate/releases/download/v1.27/libdeflate-1.27.tar.gz"
+sha256 = "fd87458fadf2cbac51d66762c81f41ed7c7a2bb42047f3c4e6cb74675bae9c72"
+strip_prefix = "libdeflate-1.27"
+
+[metadata]
+license = "MIT"
+
+[[patches]]
+file = "1.27.0.patch"
+sha256 = "846c31b1fbf4142e4dd468815571bbca47c8908764d49fb5dcf540677551fe3c"
