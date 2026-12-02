@@ -46,3 +46,6 @@ public_headers = ["libdeflate.h"]
 # itself includes (CMake: target_include_directories(... PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})).
 [targets.deflate.public]
 include_dirs = ["."]
+[[targets.deflate.when]]
+os = "windows"
+cflags = ["/std:c11"]

@@ -12,4 +12,4 @@ license = "MIT"
 
 [[patches]]
 file = "1.27.0.patch"
-sha256 = "846c31b1fbf4142e4dd468815571bbca47c8908764d49fb5dcf540677551fe3c"
+sha256 = "d3d3c475c5be3070fd96f9ee913910fe650582d8c39c34d7a779673bc29d1cfb"

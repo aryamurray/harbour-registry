@@ -1,9 +1,9 @@
 diff --git a/Harbour.toml b/Harbour.toml
 new file mode 100644
-index 0000000..42da5b2
+index 0000000..a64dcb4
 --- /dev/null
 +++ b/Harbour.toml
-@@ -0,0 +1,48 @@
+@@ -0,0 +1,51 @@
 +# libdeflate 1.26 (the library only; programs/ is the libdeflate-gzip CLI and test programs).
 +#
 +# Source list: upstream's CMakeLists.txt builds LIB_SOURCES, and every .c file in it is compiled on
@@ -52,3 +52,6 @@ index 0000000..42da5b2
 +# itself includes (CMake: target_include_directories(... PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})).
 +[targets.deflate.public]
 +include_dirs = ["."]
++[[targets.deflate.when]]
++os = "windows"
++cflags = ["/std:c11"]
