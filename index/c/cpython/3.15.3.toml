@@ -12,4 +12,4 @@ license = "PSF-2.0"
 
 [[patches]]
 file = "3.15.3.patch"
-sha256 = "3a166eabac45c594b8b8477b83922a35a211fd61c0c9f8f0a6615e0bdbfe01f4"
+sha256 = "4714109917704a0fa6994805b457c432ae9ad91cfb98f5b0dd9da92463c87e0f"
