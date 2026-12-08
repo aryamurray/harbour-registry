@@ -1,0 +1,15 @@
+[package]
+name = "cpython"
+version = "3.15.3"
+
+[source.tarball]
+url = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+sha256 = "c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+strip_prefix = "Python-3.15.3"
+
+[metadata]
+license = "PSF-2.0"
+
+[[patches]]
+file = "3.15.3.patch"
+sha256 = "3a166eabac45c594b8b8477b83922a35a211fd61c0c9f8f0a6615e0bdbfe01f4"
