@@ -1,0 +1,15 @@
+[package]
+name = "curl"
+version = "8.24.0"
+
+[source.tarball]
+url = "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz"
+sha256 = "879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
+strip_prefix = "curl-8.24.0"
+
+[metadata]
+license = "curl"
+
+[[patches]]
+file = "8.24.0.patch"
+sha256 = "e5886a9e02a62cff941646c957a2fcf25f1df60fcf60d91285e6679f238e3050"
