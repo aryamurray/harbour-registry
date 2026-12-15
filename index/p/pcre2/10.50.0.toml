@@ -1,0 +1,15 @@
+[package]
+name = "pcre2"
+version = "10.50.0"
+
+[source.tarball]
+url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.gz"
+sha256 = "6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
+strip_prefix = "pcre2-10.50"
+
+[metadata]
+license = "BSD-3-Clause"
+
+[[patches]]
+file = "10.50.0.patch"
+sha256 = "8eab5f5b61e7e374e50747d5149b7cca88266aa717def13b894a5f52c4a64402"

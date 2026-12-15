@@ -15,7 +15,7 @@
 # library, so that pcre2.h does not mark the API dllimport on Windows.
 [package]
 name = "pcre2"
-version = "10.49.0"
+version = "10.50.0"
 description = "Perl-compatible regular expressions, the 8-bit library (UTF-8 and Unicode properties, no JIT)"
 license = "BSD-3-Clause"
 homepage = "https://github.com/PCRE2Project/pcre2"
