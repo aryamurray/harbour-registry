@@ -1,0 +1,15 @@
+[package]
+name = "libjpeg-turbo"
+version = "3.2.2"
+
+[source.tarball]
+url = "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2.tar.gz"
+sha256 = "6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a"
+strip_prefix = "libjpeg-turbo-3.2.2"
+
+[metadata]
+license = "IJG AND BSD-3-Clause AND Zlib"
+
+[[patches]]
+file = "3.2.2.patch"
+sha256 = "8b664ba97c8d44c7f39c231b4d52ef0540d3f92dbf61156c1212ed68ba6f4d22"

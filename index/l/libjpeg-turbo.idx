@@ -1,1 +1,2 @@
 {"format_version":1,"name":"libjpeg-turbo","version":"3.2.1","yanked":false,"deps":[],"checksum":"c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f","license":"IJG AND BSD-3-Clause AND Zlib","shim":"l/libjpeg-turbo/3.2.1.toml"}
+{"format_version":1,"name":"libjpeg-turbo","version":"3.2.2","yanked":false,"deps":[],"checksum":"6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a","license":"IJG AND BSD-3-Clause AND Zlib","shim":"l/libjpeg-turbo/3.2.2.toml"}
