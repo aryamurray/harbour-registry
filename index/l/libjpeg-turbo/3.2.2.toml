@@ -12,4 +12,4 @@ license = "IJG AND BSD-3-Clause AND Zlib"
 
 [[patches]]
 file = "3.2.2.patch"
-sha256 = "8b664ba97c8d44c7f39c231b4d52ef0540d3f92dbf61156c1212ed68ba6f4d22"
+sha256 = "143ca0df5feae062eff6b878ff138e68f6c1a3dd46822d166c49a7828e7712ba"
