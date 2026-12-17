@@ -28,7 +28,7 @@
 # upstream's probes answer them on GCC, Clang and MSVC.
 [package]
 name = "libjpeg-turbo"
-version = "3.2.1"
+version = "3.2.2"
 description = "JPEG image codec: the libjpeg and TurboJPEG APIs, built without SIMD"
 license = "IJG AND BSD-3-Clause AND Zlib"
 homepage = "https://libjpeg-turbo.org"
