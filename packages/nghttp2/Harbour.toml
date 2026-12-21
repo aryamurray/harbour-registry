@@ -35,7 +35,7 @@
 # macOS: CMake adds -D__APPLE_USE_RFC_3542 for Apple.
 [package]
 name = "nghttp2"
-version = "1.71.0"
+version = "1.72.0"
 description = "HTTP/2 C library: frames, sessions, streams and HPACK (libnghttp2 only)"
 license = "MIT"
 homepage = "https://nghttp2.org"
