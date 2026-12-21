@@ -1,0 +1,15 @@
+[package]
+name = "nghttp2"
+version = "1.72.0"
+
+[source.tarball]
+url = "https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.gz"
+sha256 = "443b05d6cae9ffe934257d350c6fb93a68d0a082503f09030a08f4b32d798dcd"
+strip_prefix = "nghttp2-1.72.0"
+
+[metadata]
+license = "MIT"
+
+[[patches]]
+file = "1.72.0.patch"
+sha256 = "b9b463bf961b5b8310f50a8f43b44c7190e6ac0579bbd60db506ac62a100c710"
