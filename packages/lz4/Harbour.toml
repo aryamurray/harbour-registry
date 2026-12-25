@@ -7,7 +7,7 @@
 # frame API, and a private copy of xxHash (the frame format's content checksum).
 [package]
 name = "lz4"
-version = "1.11.1"
+version = "1.12.0"
 description = "Extremely fast lossless compression: LZ4 blocks, high-compression mode and the frame format"
 license = "BSD-2-Clause"
 homepage = "https://lz4.org"

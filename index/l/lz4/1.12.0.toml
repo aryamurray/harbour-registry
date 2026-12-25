@@ -1,0 +1,15 @@
+[package]
+name = "lz4"
+version = "1.12.0"
+
+[source.tarball]
+url = "https://github.com/lz4/lz4/releases/download/v1.12.0/lz4-1.12.0.tar.gz"
+sha256 = "90da509d3f0e5d4c6457ab1046a32c986a8e0785ab899086df1cffbcc2220954"
+strip_prefix = "lz4-1.12.0"
+
+[metadata]
+license = "BSD-2-Clause"
+
+[[patches]]
+file = "1.12.0.patch"
+sha256 = "2c1e11811b47d2065e15c6236263c7b18b9235b0617bd8017cd952b21947218f"
